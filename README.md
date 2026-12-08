@@ -26,7 +26,7 @@ c_programming_studies/
 
 | Book | Author(s) | Status | Folder |
 | :--- | :--- | :--- | :--- |
-| *Linguagem C Completa e Descomplicada* | Andre Backes | In Progress | [`/book-title-1`](./book-title-1) |
+| *Linguagem C Completa e Descomplicada* | Andre Backes | In Progress | [`/book-title-1`](./andre_backes_linguagem_c) |
 | *Book Title 2* | Author Name | Planned | — |
 
 ## Compiling and Running
